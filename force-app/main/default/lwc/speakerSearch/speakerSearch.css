@@ -1,0 +1,21 @@
+.container {
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.search-btn {
+    margin-top: 1rem;
+}
+
+.empty-text {
+    margin-top: 1rem;
+    color: #888;
+}

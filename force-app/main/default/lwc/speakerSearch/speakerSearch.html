@@ -1,0 +1,43 @@
+<template>
+    <lightning-layout multiple-rows class="container">
+
+        <!-- LEFT SECTION -->
+        <lightning-layout-item size="6">
+            <h2 class="title">Speaker Explorer</h2>
+
+            <lightning-input
+                label="Search by Name or Speciality"
+                placeholder="Type name or speciality"
+                onchange={handleInputChange}>
+            </lightning-input>
+
+            
+
+            <div class="slds-m-top_medium slds-m-bottom_medium">
+              <lightning-button
+                label="Search"
+                variant="brand"
+                onclick={handleSearch}
+                class="search-btn">
+            </lightning-button>
+       </div>
+
+            <template if:true={showTable}>
+                <c-speaker-list
+                    speakers={speakers}
+                    onbookspeaker={handleBookSpeaker}>
+                </c-speaker-list>
+            </template>
+        </lightning-layout-item>
+
+        
+        <lightning-layout-item size="6">
+            <c-book-session
+                speaker-id={selectedSpeakerId}
+                bio={selectedBio}
+                speciality={selectedSpeciality}>
+            </c-book-session>
+        </lightning-layout-item>
+
+    </lightning-layout>
+</template>
